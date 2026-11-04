@@ -2,16 +2,21 @@ services:
   fynn-koch-landingpage:
     build: .
     container_name: fynn-koch-landingpage
-    ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - /etc/letsencrypt:/etc/letsencrypt:ro
-      - /var/www/certbot:/var/www/certbot:ro
     networks:
       - proxy-net
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.landingpage.rule=Host(`fynn-koch.de`) || Host(`www.fynn-koch.de`)
+      - traefik.http.routers.landingpage.entrypoints=websecure
+      - traefik.http.routers.landingpage.tls.certresolver=letsencrypt
+      - traefik.http.routers.landingpage.middlewares=landingpage-www-redirect
+      - traefik.http.middlewares.landingpage-www-redirect.redirectregex.regex=^https://www\.fynn-koch\.de/(.*)
+      - traefik.http.middlewares.landingpage-www-redirect.redirectregex.replacement=https://fynn-koch.de/$${1}
+      - traefik.http.middlewares.landingpage-www-redirect.redirectregex.permanent=true
+      - traefik.http.services.landingpage.loadbalancer.server.port=80
     restart: unless-stopped
 
 networks:
   proxy-net:
     name: proxy-net
+    external: true
