@@ -1,8 +1,3 @@
-/* Hallmark · shape: horizon line, one portrait the page is read through · genre: editorial · theme: custom · redesign: full · copy: verbatim · job: hire · idea: "The page is read like Fynn's own photograph, top to bottom: blue-hour sky, the ember horizon drawn out of the picture, then the work on the dark sea below it." · vibe: "blue hour, one ember line, calm and exact"
- * paper: oklch(17% 0.036 258) · accent: oklch(73% 0.15 52) · display: Red Hat Display (found in package.json) · body: Red Hat Text (found in package.json) · hero: name and title resting on the horizon in the sky, the about text and links on the sea below, a round portrait whose own horizon runs out of the circle across the page · nav: none, as before · footer: one line on the warm shore paper · imagery: the user's portrait only · signature: the photograph's horizon continued as one ember line across the whole page
- * axes: dark/geometric-sans/warm · posture: drenched, the paper is the photograph's sea and sky, the ember is a signal · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, a portfolio list can look like any developer's; tied every colour and the hero line to the portrait so the page belongs to this one photo */
-/* Hallmark · dismissed F4 · the avatar button is the portrait with a transparent fill, the only filled control is the send button */
 @import url("./tokens.css");
 @import url("./base.css");
 @import "@fontsource/red-hat-display/latin-700.css";
