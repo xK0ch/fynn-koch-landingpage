@@ -60,7 +60,7 @@ if (contactForm && contactStatus && contactSubmit) {
     };
 
     contactSubmit.disabled = true;
-    setStatus('Sending...', '');
+    setStatus('Wird gesendet …', '');
 
     try {
       const response = await fetch('/api/contact', {
@@ -70,13 +70,13 @@ if (contactForm && contactStatus && contactSubmit) {
       });
 
       if (response.ok) {
-        setStatus('Thanks! Your message has been sent.', 'is-success');
+        setStatus('Danke! Ihre Nachricht wurde gesendet.', 'is-success');
         contactForm.reset();
       } else {
-        setStatus('Something went wrong. Please try again later.', 'is-error');
+        setStatus('Etwas ist schiefgelaufen. Bitte versuchen Sie es später noch einmal.', 'is-error');
       }
     } catch {
-      setStatus('Could not reach the server. Please try again later.', 'is-error');
+      setStatus('Der Server ist nicht erreichbar. Bitte versuchen Sie es später noch einmal.', 'is-error');
     } finally {
       contactSubmit.disabled = false;
     }
