@@ -4,22 +4,22 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Fynn Koch</title>
-  <meta name="description" content="Fynn Koch, full-stack software developer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <meta name="description" content="Fynn Koch, full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
   <link rel="canonical" href="https://fynn-koch.de/" />
 
   <!-- Open Graph (link previews in email, LinkedIn, Slack, ...) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Fynn Koch" />
-  <meta property="og:title" content="Fynn Koch, Software Developer" />
-  <meta property="og:description" content="Full-stack software developer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <meta property="og:title" content="Fynn Koch, Software Engineer" />
+  <meta property="og:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
   <meta property="og:url" content="https://fynn-koch.de/" />
   <meta property="og:image" content="https://fynn-koch.de/fynn-koch.jpg" />
   <meta property="og:image:alt" content="Fynn Koch" />
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Fynn Koch, Software Developer" />
-  <meta name="twitter:description" content="Full-stack software developer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <meta name="twitter:title" content="Fynn Koch, Software Engineer" />
+  <meta name="twitter:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
   <meta name="twitter:image" content="https://fynn-koch.de/fynn-koch.jpg" />
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -31,220 +31,120 @@
 
   <!-- HERO -->
   <section class="hero">
-    <button type="button" class="avatar-button" aria-label="Enlarge profile photo">
-      <img class="avatar" src="/fynn-koch.jpg" alt="Fynn Koch" width="140" height="140" />
-    </button>
-    <div class="hero-text">
-      <h1>Fynn Koch</h1>
-      <p class="tagline">Software developer</p>
-      <p class="about">
-        Full-stack software developer with several years of experience, including leading
-        the technical side of an international team. I work mainly with Java/Spring and
-        TypeScript/Angular, across frontend and backend, plus the occasional CLI tool.
-        Much of what you see here is self-hosted on my home server, this page included.
-      </p>
-      <div class="social">
-        <a href="https://github.com/xK0ch" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/fynn-koch-913516311/" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-          LinkedIn
-        </a>
+    <div class="container hero-stage">
+      <div class="hero-identity">
+        <h1 class="hero-name">Fynn Koch</h1>
+        <p class="tagline">Software engineer</p>
+      </div>
+      <button type="button" class="avatar-button" aria-label="Enlarge profile photo">
+        <img class="avatar" src="/fynn-koch-portrait.jpg" alt="Fynn Koch" width="800" height="800" fetchpriority="high" />
+        <span class="horizon" aria-hidden="true"></span>
+      </button>
+      <div class="hero-text">
+        <p class="about">
+          Full-stack software engineer with several years of experience, including leading
+          the technical side of an international team. I work mainly with Java/Spring and
+          TypeScript/Angular, across frontend and backend, plus the occasional CLI tool.
+          Much of what you see here is self-hosted on my home server, this page included.
+        </p>
+        <div class="social">
+          <a class="button button-quiet" href="https://github.com/xK0ch" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            GitHub
+          </a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/fynn-koch-913516311/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
-  <section class="section">
-    <h2>Projects</h2>
-    <div class="projects">
+  <section class="section projects-section">
+    <div class="container projects-layout">
+      <header class="section-head">
+        <h2>Projects</h2>
+      </header>
+      <div class="projects">
 
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>Tanzschule Family &amp; Friends</h3>
-            <p>Website for the Family &amp; Friends dance school. Hosted externally.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-angular">Angular</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://www.tanzschule-family-and-friends.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-        </div>
-      </article>
+        <article class="project">
+          <h3>Server Status</h3>
+          <p class="project-summary">Live status dashboard for self-hosted game servers, showing which are online and how many people are connected.</p>
+          <ul class="project-stack">
+            <li>TypeScript</li>
+            <li>Spring Boot</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://status.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+            <li><a href="https://status.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-gear" aria-hidden="true"></i> Swagger</a></li>
+            <li><a href="https://github.com/xK0ch/status-ui" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Frontend</a></li>
+            <li><a href="https://github.com/xK0ch/status-service" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Backend</a></li>
+          </ul>
+        </article>
 
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>Koch Reisen</h3>
-            <p>Website for the Koch Reisen travel agency. Hosted externally.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-angular">Angular</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://koch-reisen.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-        </div>
-      </article>
+        <article class="project">
+          <h3>Shikaku</h3>
+          <p class="project-summary">Japanese logic puzzle playable in the browser, with a generator and solver written in Rust and compiled to WebAssembly.</p>
+          <ul class="project-stack">
+            <li>Rust</li>
+            <li>Leptos</li>
+            <li>WebAssembly</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://shikaku.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+            <li><a href="https://github.com/xK0ch/shikaku" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a></li>
+          </ul>
+        </article>
 
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>Dance School Management System</h3>
-            <p>Management system mockup for a dance school. Built as a client project, kept as a portfolio piece after the customer's existing site turned out to cover all needs.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-angular">Angular</span>
-            <span class="tech tech-spring">Spring Boot</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://dance-school.fynn-koch.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://dance-school.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-gear" aria-hidden="true"></i></span> Swagger
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://dance-school.fynn-koch.de/v3/api-docs" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span> API Docs
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/dance-school-ui" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Frontend
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/dance-school-service" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Backend
-          </a>
-        </div>
-      </article>
+        <article class="project">
+          <h3>Sotemso</h3>
+          <p class="project-summary">Website for Sotemso, my own IT services business for small companies, starting in 2027. Websites and software, networks and workstations, and independent advice from one contact.</p>
+          <ul class="project-stack">
+            <li>Angular</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://sotemso.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+          </ul>
+        </article>
 
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>Shikaku</h3>
-            <p>Japanese logic puzzle playable in the browser, with a generator and solver written in Rust and compiled to WebAssembly.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-rust">Rust</span>
-            <span class="tech tech-leptos">Leptos</span>
-            <span class="tech tech-wasm">WebAssembly</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://shikaku.fynn-koch.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/shikaku" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Source
-          </a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>Server Status</h3>
-            <p>Live status dashboard for self-hosted game servers, showing which are online and how many people are connected.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-typescript">TypeScript</span>
-            <span class="tech tech-spring">Spring Boot</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://status.fynn-koch.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://status.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-gear" aria-hidden="true"></i></span> Swagger
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/status-ui" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Frontend
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/status-service" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Backend
-          </a>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-main">
-          <div class="card-body">
-            <h3>MealPlan</h3>
-            <p>Fixed meal plans you build once and then simply eat down, no calorie tracking. Invite-only, with AI-assisted plan generation planned.</p>
-          </div>
-          <div class="card-footer">
-            <span class="tech tech-react">React</span>
-            <span class="tech tech-spring">Spring Boot</span>
-          </div>
-        </div>
-        <div class="card-links">
-          <a href="https://meals.fynn-koch.de" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span> UI
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://meals.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-gear" aria-hidden="true"></i></span> Swagger
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://meals.fynn-koch.de/v3/api-docs" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span> API Docs
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/mealplan-ui" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Frontend
-          </a>
-          <span class="link-divider">&bull;</span>
-          <a href="https://github.com/xK0ch/mealplan-service" target="_blank" rel="noopener noreferrer">
-            <span class="link-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span> Backend
-          </a>
-        </div>
-      </article>
-
+      </div>
     </div>
   </section>
 
   <!-- RESUME -->
-  <section class="section">
-    <h2>Resume</h2>
-    <div class="resume">
+  <section class="section resume-section">
+    <div class="container resume">
       <div class="resume-text">
+        <h2>Resume</h2>
         <h3>Full CV as PDF</h3>
         <p>My complete resume with experience and education, kept up to date and available in German and English.</p>
       </div>
-      <div class="resume-actions">
-        <a href="https://resume.fynn-koch.de/?lang=de" target="_blank" rel="noopener noreferrer">
-          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Lebenslauf (DE)
-        </a>
-        <a href="https://resume.fynn-koch.de/?lang=en" target="_blank" rel="noopener noreferrer">
-          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Resume (EN)
-        </a>
-      </div>
+      <ul class="resume-actions">
+        <li>
+          <a href="https://resume.fynn-koch.de/?lang=en" target="_blank" rel="noopener noreferrer" hreflang="en">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Resume (EN)
+          </a>
+        </li>
+        <li>
+          <a href="https://resume.fynn-koch.de/?lang=de" target="_blank" rel="noopener noreferrer" hreflang="de">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Lebenslauf (DE)
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section class="section">
-    <h2>Contact</h2>
-    <div class="contact">
-      <p class="contact-intro">
-        Interested in working together, or have a question? Send me a message.
-      </p>
+  <section class="section contact-section" id="contact">
+    <div class="container contact">
+      <div class="contact-head">
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Interested in working together, or have a question? Send me a message.
+        </p>
+      </div>
       <form class="contact-form" id="contact-form" novalidate>
         <div class="form-row">
           <div class="field">
@@ -261,24 +161,31 @@
           <textarea id="contact-message" name="message" rows="5" required></textarea>
         </div>
         <div class="contact-actions">
-          <button type="submit" class="contact-submit">
+          <button type="submit" class="button contact-submit">
             <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message
           </button>
           <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
         </div>
+        <p class="contact-privacy">Your message is sent by email and handled as described in the <a href="/datenschutz" hreflang="de">privacy policy</a>.</p>
       </form>
     </div>
   </section>
 
 </main>
 
-<footer>
-  <p>&copy; 2026 Fynn Koch</p>
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>&copy; 2026 Fynn Koch</p>
+    <nav class="footer-links" aria-label="Legal">
+      <a href="/impressum" hreflang="de">Impressum</a>
+      <a href="/datenschutz" hreflang="de">Datenschutz</a>
+    </nav>
+  </div>
 </footer>
 
 <!-- Lightbox for the profile photo -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Profile photo" hidden>
-  <img class="lightbox-image" src="/fynn-koch.jpg" alt="Fynn Koch" />
+  <img class="lightbox-image" src="/fynn-koch.jpg" alt="Fynn Koch" width="3024" height="4032" />
 </div>
 
 <script type="module" src="/src/main.ts"></script>
