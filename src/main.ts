@@ -38,6 +38,22 @@ const contactForm = document.querySelector<HTMLFormElement>('#contact-form');
 const contactStatus = document.querySelector<HTMLElement>('#contact-status');
 const contactSubmit = document.querySelector<HTMLButtonElement>('.contact-submit');
 
+const statusMessages = {
+  de: {
+    sending: 'Wird gesendet …',
+    sent: 'Danke! Ihre Nachricht wurde gesendet.',
+    failed: 'Etwas ist schiefgelaufen. Bitte versuchen Sie es später noch einmal.',
+    unreachable: 'Der Server ist nicht erreichbar. Bitte versuchen Sie es später noch einmal.',
+  },
+  en: {
+    sending: 'Sending...',
+    sent: 'Thanks! Your message has been sent.',
+    failed: 'Something went wrong. Please try again later.',
+    unreachable: 'Could not reach the server. Please try again later.',
+  },
+};
+const messages = document.documentElement.lang === 'en' ? statusMessages.en : statusMessages.de;
+
 if (contactForm && contactStatus && contactSubmit) {
   const setStatus = (message: string, variant: '' | 'is-success' | 'is-error') => {
     contactStatus.className = variant ? `contact-status ${variant}` : 'contact-status';
@@ -60,7 +76,7 @@ if (contactForm && contactStatus && contactSubmit) {
     };
 
     contactSubmit.disabled = true;
-    setStatus('Wird gesendet …', '');
+    setStatus(messages.sending, '');
 
     try {
       const response = await fetch('/api/contact', {
@@ -70,13 +86,13 @@ if (contactForm && contactStatus && contactSubmit) {
       });
 
       if (response.ok) {
-        setStatus('Danke! Ihre Nachricht wurde gesendet.', 'is-success');
+        setStatus(messages.sent, 'is-success');
         contactForm.reset();
       } else {
-        setStatus('Etwas ist schiefgelaufen. Bitte versuchen Sie es später noch einmal.', 'is-error');
+        setStatus(messages.failed, 'is-error');
       }
     } catch {
-      setStatus('Der Server ist nicht erreichbar. Bitte versuchen Sie es später noch einmal.', 'is-error');
+      setStatus(messages.unreachable, 'is-error');
     } finally {
       contactSubmit.disabled = false;
     }

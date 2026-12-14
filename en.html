@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fynn Koch</title>
+  <meta name="description" content="Fynn Koch, full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <link rel="canonical" href="https://fynn-koch.de/en" />
+  <link rel="alternate" hreflang="de" href="https://fynn-koch.de/" />
+  <link rel="alternate" hreflang="en" href="https://fynn-koch.de/en" />
+  <link rel="alternate" hreflang="x-default" href="https://fynn-koch.de/" />
+
+  <!-- Open Graph (link previews in email, LinkedIn, Slack, ...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Fynn Koch" />
+  <meta property="og:title" content="Fynn Koch, Software Engineer" />
+  <meta property="og:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <meta property="og:url" content="https://fynn-koch.de/en" />
+  <meta property="og:image" content="https://fynn-koch.de/fynn-koch.jpg" />
+  <meta property="og:image:alt" content="Fynn Koch" />
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Fynn Koch, Software Engineer" />
+  <meta name="twitter:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
+  <meta name="twitter:image" content="https://fynn-koch.de/fynn-koch.jpg" />
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-bar">
+      <nav class="language-switch" aria-label="Language">
+        <a href="/" hreflang="de" lang="de">DE</a>
+        <a href="/en" hreflang="en" lang="en" aria-current="page">EN</a>
+      </nav>
+    </div>
+    <div class="container hero-stage">
+      <div class="hero-identity">
+        <h1 class="hero-name">Fynn Koch</h1>
+        <p class="tagline">Software engineer</p>
+      </div>
+      <button type="button" class="avatar-button" aria-label="Enlarge profile photo">
+        <img class="avatar" src="/fynn-koch-portrait.jpg" alt="Fynn Koch" width="800" height="800" fetchpriority="high" />
+        <span class="horizon" aria-hidden="true"></span>
+      </button>
+      <div class="hero-text">
+        <p class="about">
+          Full-stack software engineer with several years of experience, including leading
+          the technical side of an international team. I work mainly with Java/Spring and
+          TypeScript/Angular, across frontend and backend, plus the occasional CLI tool.
+          Much of what you see here is self-hosted on my home server, this page included.
+        </p>
+        <div class="social">
+          <a class="button button-quiet" href="https://github.com/xK0ch" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            GitHub
+          </a>
+          <a class="button button-quiet" href="https://www.linkedin.com/in/fynn-koch-913516311/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section">
+    <div class="container projects-layout">
+      <header class="section-head">
+        <h2>Projects</h2>
+      </header>
+      <div class="projects">
+
+        <article class="project">
+          <h3>Server Status</h3>
+          <p class="project-summary">Live status dashboard for self-hosted game servers, showing which are online and how many people are connected.</p>
+          <ul class="project-stack">
+            <li>TypeScript</li>
+            <li>Spring Boot</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://status.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+            <li><a href="https://status.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-gear" aria-hidden="true"></i> Swagger</a></li>
+            <li><a href="https://github.com/xK0ch/status-ui" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Frontend</a></li>
+            <li><a href="https://github.com/xK0ch/status-service" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Backend</a></li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>Shikaku</h3>
+          <p class="project-summary">Japanese logic puzzle playable in the browser, with a generator and solver written in Rust and compiled to WebAssembly.</p>
+          <ul class="project-stack">
+            <li>Rust</li>
+            <li>Leptos</li>
+            <li>WebAssembly</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://shikaku.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+            <li><a href="https://github.com/xK0ch/shikaku" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a></li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <h3>Sotemso</h3>
+          <p class="project-summary">Website for Sotemso, my own IT services business for small companies. Websites and software, networks and workstations, and independent advice.</p>
+          <ul class="project-stack">
+            <li>Angular</li>
+          </ul>
+          <ul class="project-links">
+            <li><a href="https://sotemso.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="section resume-section">
+    <div class="container resume">
+      <div class="resume-text">
+        <h2>Resume</h2>
+        <h3>Full CV as PDF</h3>
+        <p>My complete resume with experience and education, kept up to date and available in German and English.</p>
+      </div>
+      <ul class="resume-actions">
+        <li>
+          <a href="https://resume.fynn-koch.de/?lang=en" target="_blank" rel="noopener noreferrer" hreflang="en">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Resume (EN)
+          </a>
+        </li>
+        <li>
+          <a href="https://resume.fynn-koch.de/?lang=de" target="_blank" rel="noopener noreferrer" hreflang="de">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Lebenslauf (DE)
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact">
+      <div class="contact-head">
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Interested in working together, or have a question? Send me a message.
+        </p>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="contact-actions">
+          <button type="submit" class="button contact-submit">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message
+          </button>
+          <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+        </div>
+        <p class="contact-privacy">Your message is sent by email and handled as described in the <a href="/datenschutz" hreflang="de">privacy policy</a>.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>&copy; 2026 Fynn Koch</p>
+    <nav class="footer-links" aria-label="Legal">
+      <a href="/impressum" hreflang="de">Impressum</a>
+      <a href="/datenschutz" hreflang="de">Datenschutz</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Lightbox for the profile photo -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Profile photo" hidden>
+  <img class="lightbox-image" src="/fynn-koch.jpg" alt="Fynn Koch" width="3024" height="4032" />
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+
+</body>
+</html>

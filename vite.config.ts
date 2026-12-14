@@ -7,6 +7,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: page('./index.html'),
+        en: page('./en.html'),
         impressum: page('./impressum.html'),
         datenschutz: page('./datenschutz.html'),
       },
