@@ -17,14 +17,14 @@
   <meta property="og:title" content="Fynn Koch, Software Engineer" />
   <meta property="og:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
   <meta property="og:url" content="https://fynn-koch.de/en" />
-  <meta property="og:image" content="https://fynn-koch.de/fynn-koch.jpg" />
+  <meta property="og:image" content="https://fynn-koch.de/fynn-koch-portrait.jpg" />
   <meta property="og:image:alt" content="Fynn Koch" />
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Fynn Koch, Software Engineer" />
   <meta name="twitter:description" content="Full-stack software engineer. Java/Spring and TypeScript/Angular, frontend and backend. A portfolio of self-hosted projects with source code and live demos." />
-  <meta name="twitter:image" content="https://fynn-koch.de/fynn-koch.jpg" />
+  <meta name="twitter:image" content="https://fynn-koch.de/fynn-koch-portrait.jpg" />
 
   <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -61,11 +61,11 @@
         </p>
         <div class="social">
           <a class="button button-quiet" href="https://github.com/xK0ch" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <svg class="icon" aria-hidden="true"><use href="/icons.svg#github" /></svg>
             GitHub
           </a>
           <a class="button button-quiet" href="https://www.linkedin.com/in/fynn-koch-913516311/" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            <svg class="icon" aria-hidden="true"><use href="/icons.svg#linkedin" /></svg>
             LinkedIn
           </a>
         </div>
@@ -89,10 +89,10 @@
             <li>Spring Boot</li>
           </ul>
           <ul class="project-links">
-            <li><a href="https://status.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
-            <li><a href="https://status.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-gear" aria-hidden="true"></i> Swagger</a></li>
-            <li><a href="https://github.com/xK0ch/status-ui" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Frontend</a></li>
-            <li><a href="https://github.com/xK0ch/status-service" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Backend</a></li>
+            <li><a href="https://status.fynn-koch.de" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#globe" /></svg> UI</a></li>
+            <li><a href="https://status.fynn-koch.de/swagger-docs" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#gear" /></svg> Swagger</a></li>
+            <li><a href="https://github.com/xK0ch/status-ui" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#github" /></svg> Frontend</a></li>
+            <li><a href="https://github.com/xK0ch/status-service" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#github" /></svg> Backend</a></li>
           </ul>
         </article>
 
@@ -105,8 +105,8 @@
             <li>WebAssembly</li>
           </ul>
           <ul class="project-links">
-            <li><a href="https://shikaku.fynn-koch.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
-            <li><a href="https://github.com/xK0ch/shikaku" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a></li>
+            <li><a href="https://shikaku.fynn-koch.de" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#globe" /></svg> UI</a></li>
+            <li><a href="https://github.com/xK0ch/shikaku" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#github" /></svg> Source</a></li>
           </ul>
         </article>
 
@@ -117,7 +117,7 @@
             <li>Angular</li>
           </ul>
           <ul class="project-links">
-            <li><a href="https://sotemso.de" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i> UI</a></li>
+            <li><a href="https://sotemso.de" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="/icons.svg#globe" /></svg> UI</a></li>
           </ul>
         </article>
 
@@ -136,12 +136,12 @@
       <ul class="resume-actions">
         <li>
           <a href="https://resume.fynn-koch.de/?lang=en" target="_blank" rel="noopener noreferrer" hreflang="en">
-            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Resume (EN)
+            <svg class="icon" aria-hidden="true"><use href="/icons.svg#file-pdf" /></svg> Resume (EN)
           </a>
         </li>
         <li>
           <a href="https://resume.fynn-koch.de/?lang=de" target="_blank" rel="noopener noreferrer" hreflang="de">
-            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Lebenslauf (DE)
+            <svg class="icon" aria-hidden="true"><use href="/icons.svg#file-pdf" /></svg> Lebenslauf (DE)
           </a>
         </li>
       </ul>
@@ -157,7 +157,11 @@
           Interested in working together, or have a question? Send me a message.
         </p>
       </div>
-      <form class="contact-form" id="contact-form" novalidate>
+      <form class="contact-form" id="contact-form" novalidate
+            data-sending="Sending..."
+            data-sent="Thanks! Your message has been sent."
+            data-failed="Something went wrong. Please try again later."
+            data-unreachable="Could not reach the server. Please try again later.">
         <div class="form-row">
           <div class="field">
             <label for="contact-name">Name</label>
@@ -174,7 +178,7 @@
         </div>
         <div class="contact-actions">
           <button type="submit" class="button contact-submit">
-            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message
+            <svg class="icon" aria-hidden="true"><use href="/icons.svg#paper-plane" /></svg> Send message
           </button>
           <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
         </div>
@@ -196,9 +200,9 @@
 </footer>
 
 <!-- Lightbox for the profile photo -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Profile photo" hidden>
-  <img class="lightbox-image" src="/fynn-koch.jpg" alt="Fynn Koch" width="3024" height="4032" />
-</div>
+<dialog class="lightbox" id="lightbox" aria-label="Profile photo">
+  <img class="lightbox-image" data-src="/fynn-koch.jpg" alt="Fynn Koch" width="1200" height="1600" />
+</dialog>
 
 <script type="module" src="/src/main.ts"></script>
 
